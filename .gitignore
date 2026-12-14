@@ -1,0 +1,20 @@
+# VS 中间文件
+bin/
+obj/
+.vs/
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.obj
+*.user
+
+# 运行日志与导出文件
+log.txt
+score_report.txt
+rank_report.txt
+*_成绩单.txt
+
+# 压缩包
+*.zip

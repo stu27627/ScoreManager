@@ -1,0 +1,37 @@
+学生成绩管理系统 —— 小组作业（合并版）
+
+【怎么运行】
+双击 ScoreManager.sln 用 VS2022 打开，直接按 F5（已配好 Release|x64，
+工作目录是 data 文件夹，数据文件都在那里）。
+启动页选 1 登录，0 退出。
+
+【测试账号】
+  管理员 admin / 123456
+  教师   t01   / 123456
+  学生   s01、s02、s03 / 123456
+
+【文件结构】
+  src\main.cpp     主程序：设置编码 → 读数据 → 交给界面
+  src\Menu.h/.cpp  界面层：所有菜单和 cin/cout
+  src\Manager.h/.cpp 业务层：登录、成绩、排名、统计、导入导出
+  src\Storage.h/.cpp 文件层：user.txt / sub.txt / score.txt / log.txt
+  src\Model.h/.cpp  数据类：User 及三个子类、Subject、Score、Log
+  src\Exception.h   自定义异常（AppException 及其子类）
+  data\             初始数据（账号、科目、成绩、导入样例）
+
+  说明：每个 .h/.cpp 文件第 1 行都标了 [成员 B 编写]；组员 A（原 综合实训.cpp）
+        的功能已经全部合并进 Menu / Manager / Storage，凡是他那部分的代码都
+        带有 【组员A】 注释，例如：登录、密码修改、学生查分、教师录分、
+        管理员账号管理、科目增删改查、批量导入导出、成绩分布图、操作日志。
+
+【对应实验】
+  实验一  vector / 迭代器       —— 各个 vector 数据表
+  实验二  函数重载、引用传参     —— Manager 里的重载查询函数
+  实验三  类与封装              —— User / Score / Subject
+  实验四  继承                  —— Student / Teacher / Admin
+  实验五  多态 / 虚函数         —— role()、canEditScore() 等虚函数
+  实验六  运算符重载            —— Score 的 < > == += 与 <<
+  实验七  模板与 STL            —— sortedBy / filterBy / findFirst / sumOf
+  实验八  文件 IO               —— Storage 读写四个数据文件
+  实验九  异常处理              —— 自定义异常 + 输入校验 + 成绩范围检查
+  实验十  集成菜单              —— main + Menu 的完整菜单系统
